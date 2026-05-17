@@ -1,0 +1,9 @@
+body {
+	background-color: beige;
+}
+
+.w {
+	display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;
+}
